@@ -80,8 +80,9 @@ pip install numpy pandas scipy lmfit matplotlib jupyter
 ├── 01_aberration_doppler.ipynb    -- Relativistic aberration and Doppler effect
 ├── 02_ism_radiation_dust.ipynb    -- Radiation and dust in the interstellar medium
 ├── 03_hi_spiral_arms.ipynb        -- Spiral arms from HI 21 cm emission
-├── vel.txt                        -- Line-of-sight velocities in m/s (used by notebook 3)
-├── 21cmsurvey_full.txt            -- Longitudes (first row) and brightness temperatures (notebook 3)
+├── cma_data.pdf                   -- Canis Major's coordinates (project 1)
+├── vel.txt                        -- Line-of-sight velocities in m/s (project 3)
+├── 21cmsurvey_full.txt            -- Longitudes (first row) and brightness temperatures (project 3)
 └── README.md                      -- Project overview and documentation
 ```
 
